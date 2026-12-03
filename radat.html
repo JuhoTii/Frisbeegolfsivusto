@@ -95,6 +95,30 @@
                 </div>
             </article>
         </section>
+
+        <section>
+            <h2>Äänestä hienompi rata</h2>
+            <form class="kortti aanestys" action="#">
+                <fieldset>
+                    <legend>Kumpi rata on hienompi?</legend>
+                    <input type="radio" id="epila" name="rata" value="epila" required>
+                    <label for="epila">Epilä</label>
+                    <input type="radio" id="sentteri" name="rata" value="sentteri">
+                    <label for="sentteri">Sentteri</label>
+                </fieldset>
+
+                <label for="nimi">Nimi</label>
+                <input type="text" id="nimi" name="nimi" required>
+
+                <label for="sahkoposti">Sähköposti</label>
+                <input type="email" id="sahkoposti" name="sahkoposti" required>
+
+                <label for="perustelu">Perustelu</label>
+                <textarea id="perustelu" name="perustelu" rows="4"></textarea>
+
+                <button type="submit">Lähetä ääni</button>
+            </form>
+        </section>
     </main>
 
     <footer>

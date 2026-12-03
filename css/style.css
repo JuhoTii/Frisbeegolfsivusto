@@ -116,6 +116,32 @@ section {
     padding-left: 0;
 }
 
+.lentonumerot {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 1.5rem;
+}
+
+.lentonumerot caption {
+    font-weight: bold;
+    color: #2e7d32;
+    text-align: left;
+    padding-bottom: 0.5rem;
+}
+
+.lentonumerot th,
+.lentonumerot td {
+    border: 1px solid #ddd;
+    padding: 0.5rem 1rem;
+    text-align: left;
+}
+
+.lentonumerot thead th {
+    background-color: #2e7d32;
+    color: white;
+}
+
 /* kiekko sivun asettelu kuvat vasemmalla tekstit oikeella */
 .kiekko {
     display: grid;
@@ -209,6 +235,37 @@ section {
 .ratakuvat figcaption {
     font-weight: bold;
     color: #2e7d32;
+}
+
+.aanestys fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.aanestys legend {
+    padding: 0;
+}
+
+.aanestys label {
+    display: block;
+    margin-top: 1rem;
+}
+
+.aanestys fieldset label {
+    display: inline;
+}
+
+.aanestys input[type="text"],
+.aanestys input[type="email"],
+.aanestys textarea {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+}
+
+.aanestys button {
+    margin-top: 1rem;
 }
 
 footer {
