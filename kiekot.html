@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <a class="ohita" href="#sisalto">Siirry sisältöön</a>
     <header>
         <h1>Frisbeegolf Kiekot</h1>
         <nav>
@@ -20,7 +21,7 @@
         </nav>
     </header>
 
-    <main>
+    <main id="sisalto">
         <section>
             <h2>Kiekkotyypit</h2>
             <p>
@@ -63,7 +64,7 @@
         <section>
             <h2>Lentonumerot</h2>
             <div class="kortit">
-                <article class="kortti kortti-levea">
+                <div class="kortti kortti-levea">
                     <p>Useimpiin kiekkoihin on painettu neljä lentonumeroa, jotka kuvaavat kiekon lentoa:</p>
                     <ul>
                         <li><strong>Nopeus</strong> (1-14): kuinka kovaa kiekko pitää heittää, jotta se lentää oikein.</li>
@@ -71,61 +72,63 @@
                         <li><strong>Kääntö</strong> (+1 - -5): kuinka paljon kiekko kääntyy lennon alussa oikealle (oikeakätisen rystyheitossa).</li>
                         <li><strong>Feidi</strong> (0-5): kuinka voimakkaasti kiekko kaartaa vasemmalle lennon lopussa.</li>
                     </ul>
-                </article>
+                </div>
             </div>
 
-            <table class="lentonumerot">
-                <caption>Omien kiekkojeni lentonumerot</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Kiekko</th>
-                        <th scope="col">Valmistaja</th>
-                        <th scope="col">Tyyppi</th>
-                        <th scope="col">Nopeus</th>
-                        <th scope="col">Liito</th>
-                        <th scope="col">Kääntö</th>
-                        <th scope="col">Feidi</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Jokeri</th>
-                        <td>Prodiscus</td>
-                        <td>Putteri</td>
-                        <td>3</td>
-                        <td>3</td>
-                        <td>0</td>
-                        <td>2</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">M4</th>
-                        <td>Prodigy</td>
-                        <td>Midari</td>
-                        <td>5</td>
-                        <td>5</td>
-                        <td>-1</td>
-                        <td>1</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">F5</th>
-                        <td>Prodigy</td>
-                        <td>Väylädraiveri</td>
-                        <td>8</td>
-                        <td>6</td>
-                        <td>-2</td>
-                        <td>1</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">D2</th>
-                        <td>Prodigy</td>
-                        <td>Pituusdraiveri</td>
-                        <td>13</td>
-                        <td>6</td>
-                        <td>-0.5</td>
-                        <td>3</td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="taulukko-rulla" tabindex="0" role="region" aria-label="Lentonumerotaulukko">
+                <table class="lentonumerot">
+                    <caption>Omien kiekkojeni lentonumerot</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Kiekko</th>
+                            <th scope="col">Valmistaja</th>
+                            <th scope="col">Tyyppi</th>
+                            <th scope="col">Nopeus</th>
+                            <th scope="col">Liito</th>
+                            <th scope="col">Kääntö</th>
+                            <th scope="col">Feidi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Jokeri</th>
+                            <td>Prodiscus</td>
+                            <td>Putteri</td>
+                            <td>3</td>
+                            <td>3</td>
+                            <td>0</td>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">M4</th>
+                            <td>Prodigy</td>
+                            <td>Midari</td>
+                            <td>5</td>
+                            <td>5</td>
+                            <td>-1</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">F5</th>
+                            <td>Prodigy</td>
+                            <td>Väylädraiveri</td>
+                            <td>8</td>
+                            <td>6</td>
+                            <td>-2</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">D2</th>
+                            <td>Prodigy</td>
+                            <td>Pituusdraiveri</td>
+                            <td>13</td>
+                            <td>6</td>
+                            <td>-0.5</td>
+                            <td>3</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
 
         <section>
